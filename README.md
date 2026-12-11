@@ -1,6 +1,6 @@
 # Calibre
 
-Skill para identificar hardware, comprobar compatibilidad y preparar cotizaciones. Reúne **Atlas de Refacciones**, **Atlas Repuestos** y **Atlas Mac**. El nombre anterior de la skill unificada era Workbench.
+Skill para identificar hardware, comprobar compatibilidad y preparar cotizaciones. Reúne **Atlas de Refacciones**, **Atlas Repuestos** y **Atlas Mac**.
 
 ## Qué abarca
 
@@ -68,11 +68,6 @@ Impuesto (8.25%): $15.27 USD\
 
 La calculadora usa una tasa fija configurada por el usuario; no consulta tasas vigentes ni sustituye un cálculo fiscal para otra dirección.
 
-## Versiones anteriores
-
-- Números de parte: [Atlas de Refacciones](https://github.com/jeftezmont/consultar-numeros-de-parte).
-- [Atlas Repuestos](https://github.com/jeftezmont/atlas-repuestos).
-- [Atlas Mac](https://github.com/jeftezmont/atlas-mac).
 
 ## Licencia
 
